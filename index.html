@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>SPU Anime</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-black">
+
+<div class="container">
+
+<a class="navbar-brand logo" href="#">SPU ANIME</a>
+
+<button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+<span class="navbar-toggler-icon"></span>
+</button>
+
+<div class="collapse navbar-collapse" id="menu">
+
+<ul class="navbar-nav ms-auto">
+
+<li class="nav-item dropdown">
+<a class="nav-link dropdown-toggle" data-bs-toggle="dropdown">อนิเมะ</a>
+
+<ul class="dropdown-menu">
+
+<li><a class="dropdown-item">Hunter x Hunter</a></li>
+<li><a class="dropdown-item">Demon Slayer</a></li>
+<li><a class="dropdown-item">One Piece</a></li>
+
+</ul>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#about">เกี่ยวกับเรา</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#contact">ติดต่อเรา</a>
+</li>
+
+</ul>
+
+</div>
+</div>
+</nav>
+
+<!-- BANNER -->
+<section class="banner">
+
+<div class="banner-text">
+
+<h1>ANIME WORLD</h1>
+<p>รวมอนิเมะยอดนิยม</p>
+
+</div>
+
+</section>
+
+<!-- ANIME LIST -->
+<div class="container mt-5">
+
+<h2 class="section-title">อนิเมะแนะนำ</h2>
+
+<div class="row g-4">
+
+<!-- Hunter -->
+<div class="col-md-4">
+
+<div class="card anime-card">
+
+<img src="https://img.online-station.net/image_content/2023/07/hunterxgunter_visual-421x600.jpg">
+
+<div class="card-body">
+
+<h5 class="card-title">Hunter x Hunter</h5>
+
+<button class="btn btn-netflix"
+data-bs-toggle="modal"
+data-bs-target="#hunter">
+
+รายละเอียด
+</button>
+
+</div>
+</div>
+</div>
+
+<!-- Demon Slayer -->
+<div class="col-md-4">
+
+<div class="card anime-card">
+
+<img src="https://images.workpointtoday.com/workpointnews/2020/10/26180651/1603710407_43457_92991016_2660969867347763_611524693509275648_o.webp">
+
+<div class="card-body">
+
+<h5 class="card-title">Demon Slayer</h5>
+
+<button class="btn btn-netflix"
+data-bs-toggle="modal"
+data-bs-target="#demon">
+
+รายละเอียด
+</button>
+
+</div>
+</div>
+</div>
+
+<!-- One Piece -->
+<div class="col-md-4">
+
+<div class="card anime-card">
+
+<img src="https://www.techoffside.com/wp-content/uploads/2021/09/One-Piece-KV-1-1.jpg">
+
+<div class="card-body">
+
+<h5 class="card-title">One Piece</h5>
+
+<button class="btn btn-netflix"
+data-bs-toggle="modal"
+data-bs-target="#onepiece">
+
+รายละเอียด
+</button>
+
+</div>
+</div>
+</div>
+
+</div>
+</div>
+
+<!-- MODAL HUNTER -->
+<div class="modal fade" id="hunter">
+
+<div class="modal-dialog">
+
+<div class="modal-content">
+
+<div class="modal-header">
+
+<h5 class="modal-title">Hunter x Hunter</h5>
+
+<button class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+
+</div>
+
+<div class="modal-body">
+
+<img src="https://img.online-station.net/image_content/2023/07/hunterxgunter_visual-421x600.jpg" class="img-fluid mb-3">
+
+<p><b>ผู้สร้าง:</b> Yoshihiro Togashi</p>
+
+<p>
+เรื่องราวของ กอร์น เด็กชายที่ต้องการเป็นฮันเตอร์
+เพื่อค้นหาพ่อของเขา และได้พบเพื่อนสำคัญอย่าง
+คิรัว คุราปิก้า และเลโอริโอ
+</p>
+
+</div>
+
+</div>
+</div>
+</div>
+
+<!-- MODAL DEMON -->
+<div class="modal fade" id="demon">
+
+<div class="modal-dialog">
+
+<div class="modal-content">
+
+<div class="modal-header">
+
+<h5 class="modal-title">Demon Slayer</h5>
+
+<button class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+
+</div>
+
+<div class="modal-body">
+
+<img src="https://images.workpointtoday.com/workpointnews/2020/10/26180651/1603710407_43457_92991016_2660969867347763_611524693509275648_o.webp" class="img-fluid mb-3">
+
+<p><b>ผู้สร้าง:</b> Koyoharu Gotouge</p>
+
+<p>
+ทันจิโร่ เด็กหนุ่มที่ครอบครัวถูกปีศาจฆ่า
+และต้องเข้าร่วมหน่วยพิฆาตอสูร
+เพื่อช่วยน้องสาวที่กลายเป็นปีศาจ
+</p>
+
+</div>
+
+</div>
+</div>
+</div>
+
+<!-- MODAL ONE PIECE -->
+<div class="modal fade" id="onepiece">
+
+<div class="modal-dialog">
+
+<div class="modal-content">
+
+<div class="modal-header">
+
+<h5 class="modal-title">One Piece</h5>
+
+<button class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+
+</div>
+
+<div class="modal-body">
+
+<img src="https://www.techoffside.com/wp-content/uploads/2021/09/One-Piece-KV-1-1.jpg" class="img-fluid mb-3">
+
+<p><b>ผู้สร้าง:</b> Eiichiro Oda</p>
+
+<p>
+ลูฟี่ และกลุ่มโจรสลัดหมวกฟาง
+ออกเดินทางในทะเลเพื่อค้นหาสมบัติ
+One Piece และมุ่งสู่ตำแหน่งราชาโจรสลัด
+</p>
+
+</div>
+
+</div>
+</div>
+</div>
+
+<!-- ABOUT -->
+<section id="about" class="container mt-5">
+
+<h2 class="section-title">เกี่ยวกับเรา</h2>
+
+<p>
+เว็บไซต์นี้จัดทำขึ้นเพื่อแนะนำอนิเมะยอดนิยม
+และเป็นส่วนหนึ่งของการเรียนวิชา ICT12267
+</p>
+
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="container mt-5">
+
+<h2 class="section-title">ติดต่อเรา</h2>
+
+<form>
+
+<div class="mb-3">
+<label>ชื่อ</label>
+<input type="text" class="form-control">
+</div>
+
+<div class="mb-3">
+<label>อีเมล</label>
+<input type="email" class="form-control">
+</div>
+
+<div class="mb-3">
+<label>ข้อความ</label>
+<textarea class="form-control"></textarea>
+</div>
+
+<button class="btn btn-netflix">ส่งข้อมูล</button>
+
+</form>
+
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+
+<p>© 2026 Anime | Thanatphurin Kaewlee 68002526</p>
+
+<div class="footer-links">
+
+<a href="#contact">ติดต่อเรา</a>
+<a href="https://www.facebook.com/SPUsripatumuniversity/" target="_blank">Facebook</a>
+<a href="https://www.instagram.com/sripatum_spu/" target="_blank">Instagram</a>
+<a href="https://line.me" target="_blank">Line</a>
+
+</div>
+
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
